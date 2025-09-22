@@ -1,0 +1,6 @@
+bins:
+- {stat: 1.4, sys_1: 5.927056605094978, sys_2: 6.4}
+definitions:
+  stat: {description: Uncorrelated statistical uncertainties, treatment: ADD, type: UNCORR}
+  sys_1: {treatment: MULT, type: CORR}
+  sys_2: {treatment: MULT, type: CMSLUMI12}

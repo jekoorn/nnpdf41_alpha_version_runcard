@@ -1,0 +1,95 @@
+{
+  "preprocessing": [
+    {
+      "fl": "sng",
+      "smallx": 1.1128052473068237,
+      "largex": 0.0,
+      "trainable": false
+    },
+    {
+      "fl": "g",
+      "smallx": 0.9319284558296204,
+      "largex": 0.0,
+      "trainable": false
+    },
+    {
+      "fl": "v",
+      "smallx": 0.5974007844924927,
+      "largex": 0.0,
+      "trainable": false
+    },
+    {
+      "fl": "v3",
+      "smallx": 0.2746119201183319,
+      "largex": 0.0,
+      "trainable": false
+    },
+    {
+      "fl": "v8",
+      "smallx": 0.6464044451713562,
+      "largex": 0.0,
+      "trainable": false
+    },
+    {
+      "fl": "t3",
+      "smallx": 0.025724798440933228,
+      "largex": 0.0,
+      "trainable": false
+    },
+    {
+      "fl": "t8",
+      "smallx": 0.6987207531929016,
+      "largex": 0.0,
+      "trainable": false
+    },
+    {
+      "fl": "t15",
+      "smallx": 1.1331603527069092,
+      "largex": 0.0,
+      "trainable": false
+    }
+  ],
+  "stop_epoch": 22451,
+  "best_epoch": 19749,
+  "erf_tr": 2.113081455230713,
+  "erf_vl": 2.2457823753356934,
+  "chi2": 1.1905078887939453,
+  "pos_state": "POS_PASS",
+  "arc_lengths": [
+    1.2155298060946378,
+    1.1132897423588206,
+    1.1867868901725862,
+    1.0395014736848693,
+    1.1774033961560242
+  ],
+  "integrability": [
+    0.0016891379782445455,
+    8.23562602336736e-07,
+    1.3961918290172903e-05,
+    0.029228987637905934,
+    0.004486649879254845
+  ],
+  "timing": {
+    "walltime": {
+      "Total": 1731.0482006072998,
+      "start": 0.0,
+      "replica_set": 12.343560218811035,
+      "replica_fitted": 1731.0478279590607,
+      "replica_set_to_replica_fitted": 1718.7042677402496
+    },
+    "cputime": {
+      "Total": 9306.63565985,
+      "start": 0.0,
+      "replica_set": 0.47739691500001413,
+      "replica_fitted": 9306.634669243,
+      "replica_set_to_replica_fitted": 9306.157272327999
+    }
+  },
+  "version": {
+    "keras": "3.9.0 backend='tensorflow'",
+    "tensorflow": "2.18.0",
+    "numpy": "2.0.2",
+    "nnpdf": "4.1.0",
+    "validphys": "4.1.0"
+  }
+}

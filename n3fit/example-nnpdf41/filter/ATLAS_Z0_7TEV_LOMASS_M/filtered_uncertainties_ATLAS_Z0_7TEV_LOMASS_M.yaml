@@ -1,0 +1,25 @@
+bins:
+- {stat: 521.22, sys_1: 310.24999999999994, sys_2: 496.3999999999999, sys_3: 1402.33,
+  sys_4: -372.3, sys_5: -24.82, sys_6: 62.04999999999999, sys_7: 74.45999999999998,
+  sys_8: 434.35}
+- {stat: 699.67, sys_1: 315.9799999999999, sys_2: 835.09, sys_3: 2550.4100000000003,
+  sys_4: -631.9599999999998, sys_5: 22.57, sys_6: 67.70999999999998, sys_7: 67.70999999999998,
+  sys_8: 789.95}
+- {stat: 483.12, sys_1: 131.76, sys_2: 527.04, sys_3: 1244.4, sys_4: -263.52, sys_5: 0.0,
+  sys_6: 14.64, sys_7: 58.56, sys_8: 512.4}
+- {stat: 269.2, sys_1: 47.11, sys_2: 242.27999999999997, sys_3: 417.25999999999993,
+  sys_4: -107.68, sys_5: -6.73, sys_6: 13.46, sys_7: 26.92, sys_8: 235.55}
+- {stat: 146.12, sys_1: 19.669999999999998, sys_2: 101.16, sys_3: 118.02, sys_4: -36.53000000000001,
+  sys_5: -2.81, sys_6: 2.81, sys_7: 14.050000000000002, sys_8: 98.35}
+- {stat: 59.69, sys_1: 7.62, sys_2: 45.72, sys_3: 45.72, sys_4: -8.89, sys_5: 0.0,
+  sys_6: 1.27, sys_7: 6.349999999999999, sys_8: 44.45}
+definitions:
+  stat: {description: Uncorrelated statistical uncertainties, treatment: ADD, type: UNCORR}
+  sys_1: {treatment: MULT, type: CORR}
+  sys_2: {treatment: MULT, type: CORR}
+  sys_3: {treatment: MULT, type: CORR}
+  sys_4: {treatment: MULT, type: CORR}
+  sys_5: {treatment: MULT, type: CORR}
+  sys_6: {treatment: MULT, type: UNCORR}
+  sys_7: {treatment: MULT, type: UNCORR}
+  sys_8: {treatment: MULT, type: CORR}
